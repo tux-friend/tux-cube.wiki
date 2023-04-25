@@ -2,9 +2,11 @@
 
 On the weekend of 22.4./23.4. I created my first prototype for the cube interior and the 3D printed case. 
 
-![Case v01](https://github.com/tux-friend/tux-cube/case_v01.jpg)
-![First prototype of Tux Cube](https://github.com/tux-friend/tux-cube/tux3_prototype_2.jpg)
-![idea sketch](https://github.com/tux-friend/tux-cube/idea_sketch_tux_cube.png =250x)
+<div class="images">
+  <img src="https://raw.githubusercontent.com/tux-friend/tux-cube/main/case_v01.jpg" alt="Case v01" height="250"/>
+  <img src="https://raw.githubusercontent.com/tux-friend/tux-cube/main/tux3_prototype_2.jpg" alt="1. Prototype" height="250"/>
+  <img src="https://raw.githubusercontent.com/tux-friend/tux-cube/main/idea_sketch_tux_cube.png" alt="Idea Sketch" height="250"/>
+</div>
 
 I used a BME280, MPU6500, SSD1306 Oled, ADPS9900 and VL53L1X for my first prototype. It worked amazingly good and was simple to test with micropython. Soldered all sensors together on their I²C pins. First had trouble installing MicroPython on the ESP32, because I didn't use the ESP32-C3 USB-Version.
 
@@ -16,9 +18,9 @@ Now I'm waiting for the PCB and all the ordered parts.
 The v0.1 of the ESP32-C3 PCB I ordered on 17.4. on pcbway.com. I think their are some flaws, that's why I'm already on v0.2 and hope to also order these revision as soon as possible. The PCB has two layers.
 
 <div class="images">
-  <img src="https://raw.githubusercontent.com/tux-friend/tux-cube/main/tux3_prototype_1.jpg" alt="Case v01" height="250"/>
-  <img src="tux_pcb_v02.png" alt="Case v01" height="250"/>
-  <img src="routing_pcb_v02.png" alt="Case v01" height="250"/>
+  <img src="https://raw.githubusercontent.com/tux-friend/tux-cube/main/tux_pcb_v01.png" alt="PCB v01" height="250"/>
+  <img src="https://raw.githubusercontent.com/tux-friend/tux-cube/main/tux_pcb_v02.png" alt="PCB v02" height="250"/>
+  <img src="https://raw.githubusercontent.com/tux-friend/tux-cube/main/routing_pcb_v02.png" alt="Routing PCB v02" height="250"/>
 </div>
 
 ## Case and schematics
