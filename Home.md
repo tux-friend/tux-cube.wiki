@@ -23,6 +23,10 @@ The v0.1 of the ESP32-C3 PCB I ordered on 17.4. on pcbway.com. I think their are
   <img src="https://raw.githubusercontent.com/tux-friend/tux-cube/main/routing_pcb_v02.png" alt="Routing PCB v02" height="250"/>
 </div>
 
+The PCB v0.1 I ordered without a stencil and this was impossible to solder as 0402 is really tiny... With the stencil for PCB v0.2 I needed three attempts - I have no professional frame and improvised by using a credit card to move the solder paste. For the heating plate I used a manuel switch for regulating the temperature -- not so ideal but it worked.
+
+  <img src="https://raw.githubusercontent.com/tux-friend/tux-cube/main/pcb/pcbmaking.gif" alt="PCB Making" height="400"/>
+
 ## Case and schematics
 Case design I did with FreeCAD. See "case" directory for CAD- and stl-files.
 
