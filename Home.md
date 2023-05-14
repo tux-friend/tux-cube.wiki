@@ -65,4 +65,8 @@ For programming I use MicroPython as I'm used to it and I like it 😄. For flas
 
 The driver files for the sensors can be found in the "software" folder.
 
+## Construction
 
+The first full prototype I made on 14.05.23. The soldering of all the parts was tedious as all the sensor needed to cables per connector hole. The case came out pretty good with the green filament. Putting together the cube was not possible as the sensors with cables needed to much space. So I'm planning on creating a 45x45x45mm cube. The smaller case I will adapt for a "Lite" version of the cube with a INA219, BMP280 and BH1750 sensor only.
+
+So now I need to design a bigger case...
